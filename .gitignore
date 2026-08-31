@@ -4,3 +4,21 @@
 *.class
 *Test.java
 **/test/
+
+# 前端依赖与构建产物
+**/node_modules/
+**/node-modules/
+**/dist/
+**/build/
+**/.nuxt/
+**/.next/
+**/.cache/
+*.log
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# nginx 二进制（运行时环境，体积大且可执行）
+frontend/nginx-1.20.2/nginx.exe
+frontend/nginx-1.20.2/logs/
+frontend/nginx-1.20.2/temp/
